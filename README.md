@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/Distilled-Model-Audit`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/Distilled-Model-Audit).
+
 # Distillation Receipts
 
 **"16.9x smaller, 1.4 points below the teacher" is true, and it is the smallest number on the
